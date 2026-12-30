@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "value": "TinyChart：HarmonyOS 7 ArkUI 示例",
+      "name": "module_desc"
+    },
+    {
+      "value": "TinyChart 示例",
+      "name": "EntryAbility_desc"
+    },
+    {
+      "value": "TinyChart",
+      "name": "EntryAbility_label"
+    }
+  ]
+}
